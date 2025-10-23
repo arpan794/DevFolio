@@ -8,4 +8,4 @@ Built using HTML5, CSS3, and JavaScript (ES6)
 - Accessibility (ARIA) & SEO optimized
 
 ## Live Demo
-🔗 https://devfolio-arpan.vercel.app
+🔗 https:dev-folio-sage.vercel.app
