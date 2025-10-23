@@ -1,0 +1,7 @@
+[
+  { "name": "Weather App", "description": "Live weather updates using OpenWeather API", "image": "./assets/weatherApp.jpeg", "url": "https://weatherapp.example.com" },
+  { "name": "Budget Tracker", "description": "Track your expenses and income", "image": "./assets/budgetTracker.jpeg", "url": "https://budgettracker.example.com" },
+  { "name": "Recipe Finder", "description": "Search for recipes by ingredients", "image": "./assets/recipeFinder.jpeg", "url": "https://recipefinder.example.com" },
+  { "name": "Task Tracker", "description": "Add, edit, and delete daily tasks", "image": "./assets/taskTracker.jpeg", "url": "https://tasktracker.example.com" },
+  { "name": "DevFolio", "description": "Personal portfolio site built with HTML, CSS, JS", "image": "./assets/devFolio.jpeg", "url": "https://devfolio.example.com" }
+]

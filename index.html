@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Arpan Kumar - Frontend Developer portfolio showcasing web projects and design skills."
+    />
+    <meta name="keywords" content="HTML, CSS, React, Frontend Developer" />
+
+    <!-- Social Sharing -->
+    <meta property="og:title" content="Arpan Kumar | Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Explore my projects and web development skills."
+    />
+    <meta property="og:image" content="assets/profile.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/portfolio1.png" />
+
+    <title>Arpan Kumar | Frontend Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+  </head>
+  <body>
+    <header>
+      <nav role="navigation" aria-label="Main navigation">
+        <!--<h1 style="color: white;">Arpan Kumar</h1>-->
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <div class="hero">
+          <img src="assets/profileImg.jpeg" alt="Arpan Kumar" class="hero-img" />
+          <div class="hero-text">
+            <h1>Hi, I'm <span>Arpan Kumar</span></h1>
+            <p>
+              Frontend Developer | Passionate about building user-friendly web
+              apps.
+            </p>
+            <a href="#projects"><button class="btn">View My Work</button></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <p>
+            Hi! I'm Arpan Kumar, a web developer who loves transforming ideas
+            into interactive applications.
+          </p>
+          <ul style="list-style: none">
+            <li>💻 Skilled in HTML, CSS, JS, React</li>
+            <li>📚 Learning Angular & TypeScript</li>
+            <li>🌐 Based in Bangalore</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>My Projects</h2>
+       
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form" aria-label="Contact form">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Arpan Kumar</p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
